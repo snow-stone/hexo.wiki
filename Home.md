@@ -15,7 +15,7 @@ $ git pull hexo
 # 写博客......写好
 $ git push hexo master
 # 可能需要参见从git抓取静态文件的备份并配置到可以修改博客的状态，因为next主题死活同步不上
-$ hexo g -d  # 这里就不再输密码了，通过 git push 到 username.github.io
+$ hexo g -d  # 这里就不再输密码了，通过 git push 到 username.github.io，需要三次才能完成页面更新
 ```
 ### 基本命令
 ```bash
