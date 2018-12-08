@@ -17,7 +17,9 @@ $ export NVM_DIR="$HOME/.nvm"
 $ [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 $ nvm install stable
 $ npm install -g hexo-cli
-$ hexo init
+$ hexo init # or git clone ... or git pull hexo
+$ cd hexo # dir name for hexo
+$ git clone https://github.com/theme-next/hexo-theme-next themes/next # next cannot be git synchronised
 ```
 ### 典型工作流
 ```bash
