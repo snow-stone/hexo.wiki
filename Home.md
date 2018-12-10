@@ -15,6 +15,8 @@
 $ svn update
 $ svn commit -m 'commitMessage' # modify exisisting files
 $ svn diff # ~ git diff
+$ svn add  # new file : need to add
+$ svn delete --force myfile     # if error : File is scheduled for addition, but is missing
 ```
 
 ## hexo
