@@ -20,12 +20,13 @@ $ svn delete --force myfile     # if error : File is scheduled for addition, but
 ```
 
 ## hexo
+[hexo](https://hexo.io/docs/) requires Node.js 和 Git 
 ### setup
 ```bash
 $ wget -qO- https://raw.github.com/creationix/nvm/master/install.sh | sh
 $ export NVM_DIR="$HOME/.nvm"
 $ [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-$ nvm install stable
+$ nvm install stable # 这一步就是安装 Node.js (Should be at least Node.js 8.10, recommends 10.0 or higher)
 $ npm install -g hexo-cli
 $ hexo init # or git clone ... or git pull hexo
 $ cd hexo # dir name for hexo
