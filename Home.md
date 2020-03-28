@@ -30,7 +30,7 @@ $ nvm install stable # 这一步就是安装 Node.js (Should be at least Node.js
 $ npm install -g hexo-cli
 $ hexo init # or git clone ... or git pull hexo
 $ cd hexo # dir name for hexo
-$ git clone https://github.com/theme-next/hexo-theme-next themes/next # next cannot be git synchronised
+$ git clone https://github.com/theme-next/hexo-theme-next themes/next # 如果不对next目录进行处理，git会将其当成submodule，因为它是在另外一个github project里面呀，所以需要删除".git"目录，为一劳永逸，我把隐藏文件都删掉了
 ```
 ### 典型工作流
 ```bash
@@ -72,7 +72,7 @@ $ npm install hexo-deployer-git
 $ hexo g
 $ hexo d
 # 此时发表出来的页面是空的，原因是themes/next为空的
-$ git clone https://github.com/theme-next/hexo-theme-next themes/next
+$ git clone https://github.com/theme-next/hexo-theme-next themes/next # 同上，这里需要注意！
 $ hexo clean # 重要
 $ hexo g
 $ hexo d
